@@ -288,6 +288,14 @@
       "summary": "Historical one-off marketing email snapshot with previous-fortnight send comparison, date/type/email filters, concise workflow highlights, and top ten clicked destinations.",
       "published_at": "2026-12-01T12:23:18+00:00",
       "path": "vincent/email-example-2026-11-11-24.html"
+    },
+    {
+      "agent": "marla",
+      "slug": "fuel-brand-organic-report-november-2026",
+      "title": "Fuel Brand Organic Performance: November vs October 2026",
+      "summary": "Four-brand organic search performance with separate CallRail calls, KickAss-tagged calls and GBP tracker subsets.",
+      "published_at": "2026-12-02T21:52:04+00:00",
+      "path": "marla/fuel-brand-organic-report-november-2026.html"
     }
   ]
 }
