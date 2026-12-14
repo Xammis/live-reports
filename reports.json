@@ -320,6 +320,14 @@
       "summary": "Fortnightly marketing email snapshot: prior-period comparison, regular and automated results, interactive date/type/email filters, and top ten clicked destinations.",
       "published_at": "2026-12-07T12:01:05+00:00",
       "path": "vincent/marketing-email-snapshot-2026-11-23-2026-12-06.html"
+    },
+    {
+      "agent": "vincent",
+      "slug": "fleet-prospect-email-review-2026-12-14",
+      "title": "Fleet prospect email review",
+      "summary": "Thirty-day email performance, sequence context, content recommendations and measurement limitations.",
+      "published_at": "2026-12-14T15:34:04+00:00",
+      "path": "vincent/fleet-prospect-email-review-2026-12-14.html"
     }
   ]
 }
