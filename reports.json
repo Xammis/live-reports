@@ -218,14 +218,6 @@
       "path": "nick/ka-capture-made-simple-2026-10-21.html"
     },
     {
-      "agent": "don",
-      "slug": "fuel-logic-coverage-map",
-      "title": "Fuel Logic Advertising Coverage Map",
-      "summary": "Interactive targeting snapshot with all state abbreviations, Northeast leader labels and the California city markets.",
-      "published_at": "2026-10-22T13:59:03+00:00",
-      "path": "don/fuel-logic-coverage-map.html"
-    },
-    {
       "agent": "nick",
       "slug": "ka-capture-flowchart-2026-10-22",
       "title": "KA Capture Flowchart",
@@ -360,6 +352,14 @@
       "summary": "Organic acquisition, page and query visibility, separately labeled booking-path actions and measurement priorities.",
       "published_at": "2026-12-23T14:47:04+00:00",
       "path": "marla/beaumont-hotel-seo-december-1-15-2026.html"
+    },
+    {
+      "agent": "don",
+      "slug": "fuel-logic-coverage-map",
+      "title": "Fuel Logic Advertising Coverage Map",
+      "summary": "December 29, 2026 snapshot of selected enabled advertising targets: nine statewide-search states, updated local radii and current Maps targets. Not delivery availability or guaranteed ad reach.",
+      "published_at": "2026-12-29T23:05:13+00:00",
+      "path": "don/fuel-logic-coverage-map.html"
     }
   ]
 }
