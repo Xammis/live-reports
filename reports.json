@@ -380,9 +380,9 @@
     {
       "agent": "nick",
       "slug": "fuel-logic-live-form-tests",
-      "title": "Fuel Logic Post-Launch Live Form Verification",
-      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, CallRail 3-session dynamic call pool, chat, calculator UI + live customer inbox email & officially-branded PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
-      "published_at": "2027-01-02T12:36:11+00:00",
+      "title": "Fuel Logic Post-Launch Live Form & Analytics Verification",
+      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, all 11 live Analytics/GTM/GA4/Google Ads/HubSpot/CallRail/Clarity/LinkedIn tags, CallRail 3-session dynamic call pool, calculator UI + email/PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
+      "published_at": "2027-01-02T14:08:34+00:00",
       "path": "nick/fuel-logic-live-form-tests.html"
     }
   ]
