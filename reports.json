@@ -376,6 +376,14 @@
       "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, CallRail 3-session dynamic call pool, chat, calculator UI + email/PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
       "published_at": "2027-01-02T12:20:48+00:00",
       "path": "nick/fuel-logic-live-form-tests.html"
+    },
+    {
+      "agent": "nick",
+      "slug": "fuel-logic-launch-completed",
+      "title": "Fuel Logic Launch Complete: 27 / 27 Milestones Shipped",
+      "summary": "Executive completion scorecard of all 27 completed milestones from the Fuel Logic WordPress to Astro launch on www.fuellogic.net.",
+      "published_at": "2027-01-02T12:22:57+00:00",
+      "path": "nick/fuel-logic-launch-completed.html"
     }
   ]
 }
