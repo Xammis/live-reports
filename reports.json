@@ -380,9 +380,9 @@
     {
       "agent": "nick",
       "slug": "fuel-logic-launch-completed",
-      "title": "Fuel Logic Launch Complete: 934 Pages QA'd, 27 / 27 Milestones Shipped",
-      "summary": "Executive completion scorecard of all 934 pages migrated and QA'd (250 blogs + 26 categories, 375 locations, 58 PPC ads, 107 core/one-off + 2 author pages) and all 27 launch milestones completed on www.fuellogic.net.",
-      "published_at": "2027-01-02T12:28:30+00:00",
+      "title": "Fuel Logic Launch: 934 Pages Migrated & QA'd",
+      "summary": "Executive completion scorecard of all 934 pages migrated and QA'd and all 27 launch milestones completed on www.fuellogic.net.",
+      "published_at": "2027-01-02T12:31:33+00:00",
       "path": "nick/fuel-logic-launch-completed.html"
     }
   ]
