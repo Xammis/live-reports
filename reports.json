@@ -363,14 +363,6 @@
     },
     {
       "agent": "nick",
-      "slug": "fuel-logic-launch-before-after",
-      "title": "Fuel Logic Launch Benchmark: WordPress vs. New Site",
-      "summary": "Live Google Lighthouse before-and-after benchmark across all 11 FuelLogic.net templates (mobile and desktop) comparing legacy WordPress against the new Astro site on Cloudflare Pages.",
-      "published_at": "2027-01-02T11:15:40+00:00",
-      "path": "nick/fuel-logic-launch-before-after.html"
-    },
-    {
-      "agent": "nick",
       "slug": "fuel-logic-live-form-tests",
       "title": "Fuel Logic Post-Launch Live Form Verification",
       "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, CallRail 3-session dynamic call pool, chat, calculator UI + live customer inbox email & PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
@@ -384,6 +376,14 @@
       "summary": "Executive completion scorecard of all 934 pages migrated and QA'd and all 27 launch milestones completed on www.fuellogic.net.",
       "published_at": "2027-01-02T12:31:33+00:00",
       "path": "nick/fuel-logic-launch-completed.html"
+    },
+    {
+      "agent": "nick",
+      "slug": "fuel-logic-launch-before-after",
+      "title": "Fuel Logic Launch Benchmark: WordPress vs. New Site",
+      "summary": "44-run Lighthouse before vs. after benchmark comparing WordPress to the new Astro production site on www.fuellogic.net.",
+      "published_at": "2027-01-02T12:32:11+00:00",
+      "path": "nick/fuel-logic-launch-before-after.html"
     }
   ]
 }
