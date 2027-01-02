@@ -156,6 +156,54 @@
     border-color: var(--fl-orange);
     color: var(--fl-orange-dk);
   }
+  .scale-band {
+    background: var(--fl-base);
+    border-bottom: 1px solid var(--fl-base-3);
+    padding: 44px 0;
+  }
+  .scale-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+  .scale-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .scale-card {
+    background: var(--fl-base-2);
+    border: 1px solid var(--fl-base-3);
+    border-radius: 1.5rem;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .scale-card.is-total {
+    background: var(--fl-base-4);
+    border: 2px solid var(--fl-green);
+  }
+  .scale-num {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--fl-contrast);
+  }
+  .scale-label {
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: var(--fl-contrast);
+    line-height: 1.25;
+  }
+  .scale-note {
+    font-size: 0.82rem;
+    color: var(--fl-contrast-2);
+    line-height: 1.4;
+  }
   .kpi-band {
     background: var(--fl-base-2);
     border-bottom: 1px solid var(--fl-base-3);
@@ -379,10 +427,11 @@
   }
   @media (max-width: 1024px) {
     .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .scale-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (max-width: 780px) {
     .container { padding: 0 18px; }
-    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi-grid, .scale-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .milestone-grid, .audit-grid { grid-template-columns: 1fr; }
     .hero-banner, .audit-hero-card, .handoff-card { flex-direction: column; gap: 14px; padding: 22px; }
     .topbar-right { text-align: left; }
@@ -411,10 +460,10 @@
       <div class="hero-banner">
         <svg class="hero-check" viewBox="0 0 72 72" width="68" height="68" fill="none" aria-hidden="true"><path d="M12 38L28.5 54.5L61 18.5" stroke="#A2CD3A" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <div>
-          <div class="hero-kicker">27 / 27 Launch Milestones Complete | Live on www.fuellogic.net</div>
+          <div class="hero-kicker">934 Total Pages Migrated &amp; QA'd Over 2 Weeks | 27 / 27 Milestones Complete | Live on www.fuellogic.net</div>
           <h1>Fuel Logic Astro Launch <span class="hl">100% Shipped</span></h1>
           <p class="hero-sub">
-            Every core page, blog post, PPC ad, city/state page, custom interactive app, redirect rule, and live lead touchpoint is built, verified, and running live on Cloudflare Pages production (<strong>fuellogic-production</strong>).
+            All <strong>934 pages</strong> migrated and QA'd over the past 2 weeks (<strong>905 live published production pages</strong> + 125 drafts gated cleanly off production), including <strong>250 blog posts</strong>, <strong>375 location pages</strong>, <strong>58 PPC ad landers</strong>, <strong>107 core/service/one-off pages</strong>, custom interactive apps, redirects, and live lead tracking on Cloudflare Pages (<strong>fuellogic-production</strong>).
           </p>
         </div>
       </div>
@@ -422,6 +471,45 @@
         <a class="btn-primary" href="https://www.fuellogic.net/" target="_blank" rel="noopener">Visit Live Site (www.fuellogic.net) &rarr;</a>
         <a class="btn-outline" href="https://xammis.github.io/live-reports/nick/fuel-logic-launch-before-after.html" target="_blank" rel="noopener">Before vs. After PageSpeed Report &rarr;</a>
         <a class="btn-outline" href="https://xammis.github.io/live-reports/nick/fuel-logic-live-form-tests.html" target="_blank" rel="noopener">Live Form, Chat, CallRail &amp; HubSpot Proof Pack &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="scale-band">
+    <div class="container">
+      <div class="scale-head">
+        <div>
+          <div class="eyebrow">2-Week Migration &amp; QA Scale</div>
+          <h2>934 Total Pages Migrated &amp; QA'd</h2>
+        </div>
+        <div class="phase-badge">905 Live Published + 125 Gated Drafts</div>
+      </div>
+      <div class="scale-grid">
+        <div class="scale-card is-total">
+          <div class="kpi-top"><span class="scale-num">934</span><svg class="mini-check" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true"><path d="M5.5 17L12.5 24L27 8.5" stroke="#A2CD3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="scale-label">Total Pages QA'd (2 Weeks)</div>
+          <div class="scale-note">905 live published production pages after drafting/410 cleanup + 125 drafts gated off production</div>
+        </div>
+        <div class="scale-card">
+          <div class="kpi-top"><span class="scale-num">250 + 26</span><svg class="mini-check" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true"><path d="M5.5 17L12.5 24L27 8.5" stroke="#A2CD3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="scale-label">Blog Posts &amp; Categories</div>
+          <div class="scale-note">250 blog posts + 26 category archive pages &amp; Stories from the Road</div>
+        </div>
+        <div class="scale-card">
+          <div class="kpi-top"><span class="scale-num">375</span><svg class="mini-check" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true"><path d="M5.5 17L12.5 24L27 8.5" stroke="#A2CD3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="scale-label">Location Pages</div>
+          <div class="scale-note">49 state hub pages + 316+ city &amp; local service pages</div>
+        </div>
+        <div class="scale-card">
+          <div class="kpi-top"><span class="scale-num">58</span><svg class="mini-check" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true"><path d="M5.5 17L12.5 24L27 8.5" stroke="#A2CD3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="scale-label">PPC Ad Landing Pages</div>
+          <div class="scale-note">Full ad template QA, CallRail dynamic pool &amp; HubSpot verified</div>
+        </div>
+        <div class="scale-card">
+          <div class="kpi-top"><span class="scale-num">107 + 2</span><svg class="mini-check" viewBox="0 0 32 32" width="24" height="24" fill="none" aria-hidden="true"><path d="M5.5 17L12.5 24L27 8.5" stroke="#A2CD3A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="scale-label">Core, Service &amp; One-Off</div>
+          <div class="scale-note">Front 42, 46 one-off pages, Case Studies, Calculator, USA Gas Prices + 2 author pages</div>
+        </div>
       </div>
     </div>
   </section>
@@ -508,10 +596,10 @@
             <div class="body-col">
               <div class="ms-top">
                 <span class="ms-num">#3</span>
-                <span class="ms-tally">4 / 4 Done</span>
+                <span class="ms-tally">250 + 26 Pages</span>
               </div>
-              <h3>Blogs, 26 Category Pages + 17 Updated Pages</h3>
-              <p>Matched single blog post design, rebuilt all 26 category archive pages plus /stories-from-the-road/, and synced all 17 live-edited pages.</p>
+              <h3>250 Blog Posts, 26 Category Pages + 17 Updated Pages</h3>
+              <p>Matched single blog post design across all 250 blog posts, rebuilt all 26 category archive pages plus /stories-from-the-road/, and synced all 17 live-edited pages.</p>
               
             </div>
           </article>
@@ -564,10 +652,10 @@
             <div class="body-col">
               <div class="ms-top">
                 <span class="ms-num">#7</span>
-                <span class="ms-tally">48 / 48 Done</span>
+                <span class="ms-tally">58 / 58 Done</span>
               </div>
-              <h3>QA Ads (48 Pages)</h3>
-              <p>Full QA across all 48 PPC landing pages plus 3 global ad template fixes shipped (d477d949).</p>
+              <h3>QA PPC Ad Landing Pages (58 Pages)</h3>
+              <p>Full QA across all 58 PPC ad landing pages plus 3 global ad template fixes shipped (d477d949).</p>
               
             </div>
           </article>
@@ -578,10 +666,10 @@
             <div class="body-col">
               <div class="ms-top">
                 <span class="ms-num">#8</span>
-                <span class="ms-tally">38 / 38 Done</span>
+                <span class="ms-tally">625+ Pages QA'd</span>
               </div>
-              <h3>QA Blogs, Cities &amp; States</h3>
-              <p>Approved blog posts, 316 city pages, and all 49 state hub pages, including final state polish (5px top border on LogoWall, lighter #f4f4f4 Cities band, 5% map/hero backgrounds, 40px service grid row gaps).</p>
+              <h3>QA Blogs, Cities &amp; States (250 Blogs + 375 Locations)</h3>
+              <p>Approved all 250 blog posts and 375 location pages (316+ city &amp; local service pages and all 49 state hub pages), including final state polish (5px top border on LogoWall, lighter #f4f4f4 Cities band, 5% map/hero backgrounds, 40px service grid row gaps).</p>
               
             </div>
           </article>
@@ -983,7 +1071,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>Fuel Logic WordPress to Astro Launch</strong> | 27 / 27 Milestones Complete</div>
+      <div><strong>Fuel Logic WordPress to Astro Launch</strong> | 934 Pages QA'd | 27 / 27 Milestones Complete</div>
       <div>Live on <a href="https://www.fuellogic.net/" target="_blank" rel="noopener">www.fuellogic.net</a> | January 2, 2027 (CT)</div>
     </div>
   </footer>

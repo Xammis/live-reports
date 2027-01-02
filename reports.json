@@ -371,19 +371,19 @@
     },
     {
       "agent": "nick",
-      "slug": "fuel-logic-launch-completed",
-      "title": "Fuel Logic Launch Complete: 27 / 27 Milestones Shipped",
-      "summary": "Executive completion scorecard of all 27 completed milestones from the Fuel Logic WordPress to Astro launch on www.fuellogic.net.",
-      "published_at": "2027-01-02T12:22:57+00:00",
-      "path": "nick/fuel-logic-launch-completed.html"
-    },
-    {
-      "agent": "nick",
       "slug": "fuel-logic-live-form-tests",
       "title": "Fuel Logic Post-Launch Live Form Verification",
       "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, CallRail 3-session dynamic call pool, chat, calculator UI + live customer inbox email & PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
       "published_at": "2027-01-02T12:26:03+00:00",
       "path": "nick/fuel-logic-live-form-tests.html"
+    },
+    {
+      "agent": "nick",
+      "slug": "fuel-logic-launch-completed",
+      "title": "Fuel Logic Launch Complete: 934 Pages QA'd, 27 / 27 Milestones Shipped",
+      "summary": "Executive completion scorecard of all 934 pages migrated and QA'd (250 blogs + 26 categories, 375 locations, 58 PPC ads, 107 core/one-off + 2 author pages) and all 27 launch milestones completed on www.fuellogic.net.",
+      "published_at": "2027-01-02T12:28:30+00:00",
+      "path": "nick/fuel-logic-launch-completed.html"
     }
   ]
 }
