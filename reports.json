@@ -373,8 +373,8 @@
       "agent": "nick",
       "slug": "fuel-logic-live-form-tests",
       "title": "Fuel Logic Post-Launch Live Form Verification",
-      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, chat, calculator email/PDF delivery, PandaDoc, Wufoo, and HubSpot Meetings.",
-      "published_at": "2027-01-02T11:49:18+00:00",
+      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, chat, calculator email/PDF delivery, PandaDoc, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM submission confirmation.",
+      "published_at": "2027-01-02T12:07:42+00:00",
       "path": "nick/fuel-logic-live-form-tests.html"
     }
   ]
