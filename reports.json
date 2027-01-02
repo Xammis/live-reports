@@ -360,6 +360,14 @@
       "summary": "December 29, 2026 snapshot of selected enabled advertising targets: nine statewide-search states, updated local radii and current Maps targets. Not delivery availability or guaranteed ad reach.",
       "published_at": "2026-12-29T23:05:13+00:00",
       "path": "don/fuel-logic-coverage-map.html"
+    },
+    {
+      "agent": "nick",
+      "slug": "fuel-logic-launch-before-after",
+      "title": "Fuel Logic Launch Benchmark: WordPress vs. New Site",
+      "summary": "Live Google Lighthouse before-and-after benchmark across all 11 FuelLogic.net templates (mobile and desktop) comparing legacy WordPress against the new Astro site on Cloudflare Pages.",
+      "published_at": "2027-01-02T11:15:40+00:00",
+      "path": "nick/fuel-logic-launch-before-after.html"
     }
   ]
 }
