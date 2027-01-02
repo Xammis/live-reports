@@ -373,8 +373,8 @@
       "agent": "nick",
       "slug": "fuel-logic-live-form-tests",
       "title": "Fuel Logic Post-Launch Live Form Verification",
-      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, chat, calculator UI + email/PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
-      "published_at": "2027-01-02T12:17:52+00:00",
+      "summary": "Live post-cutover verification of all 13 FuelLogic.net lead forms, CallRail 3-session dynamic call pool, chat, calculator UI + email/PDF delivery, rendered PandaDoc Quickstart document, Wufoo, HubSpot Meetings, and live HubSpot Inbox & CRM confirmation.",
+      "published_at": "2027-01-02T12:20:48+00:00",
       "path": "nick/fuel-logic-live-form-tests.html"
     }
   ]
